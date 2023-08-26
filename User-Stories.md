@@ -13,12 +13,6 @@
 *  U: As a user, who is logged in and has at least 1 watchlist already created, I would be able to remove/add stocks/assets to my watchlist.
 *  D: As a user, who is logged in and owns the watchlist in question, I expect to be able to complete remove all stocks from the watchlist and delete the entire watchlist itself.
 
-**News**
-*  C: As a user, who is logged in I should be able to create a News Section in my account.
-*  R: As a user, who is logged in, I expect to be able to read the news articles that come up on my home page.
-*  U: As a user, who is logged in, I expect to be able to remove news articles from my home page and new ones should fill in behind it.
-*  D: As a user, who is logged in, I should be able to completely remove the news section from my home page.
-
 **Search**
 *  R: As a user, I expect to be able to search for a stock by ticker symbol or company name, in the search bar.
 
