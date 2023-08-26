@@ -15,9 +15,3 @@
 * Users that are logged in, may create a watchlist for their personal use and add stocks/assets to it.
 * Users that are logged in, and own the watchlist they are trying to update, can add/remove stocks/assets to their watchlist.
 * Users that are logged in, and the owner of the watchlist, can completely remove the stocks/assets from it and delete it entirely.
-
-**News Section**
-
-* Users should be able
-* 
-* 
